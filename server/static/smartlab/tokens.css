@@ -1,0 +1,151 @@
+/* SmartLab — generated from tokens.json */
+:root, [data-theme="light"] {
+  --color-ground: #F6F8FC;
+  --color-surface: #FFFFFF;
+  --color-raised: #F0F3F9;
+  --color-ink: #0B1222;
+  --color-ink-2: #2A3550;
+  --color-muted: #4F5B72;
+  --color-hairline: #E2E7F0;
+  --color-hairline-strong: #C9D2E0;
+  --color-control-border: #7D8AA3;
+  --color-primary: #13254D;
+  --color-primary-hover: #1C3366;
+  --color-on-primary: #FFFFFF;
+  --color-link: #1D5FD0;
+  --color-signal: #2F7CF6;
+  --color-signal-hover: #1D5FD0;
+  --color-signal-tint: #E6F0FE;
+  --color-on-signal: #0B1222;
+  --color-focus: var(--color-signal);
+  --color-ok: #13254D;
+  --color-ok-tint: #E6F0FE;
+  --color-out: #1D5FD0;
+  --color-out-fill: #DCE8FD;
+  --color-out-tint: #EEF4FE;
+  --color-bad: #B4231A;
+  --color-bad-tint: #FBE3E1;
+  --color-info: #1D5FD0;
+  --color-info-tint: #E6F0FE;
+  --color-inactive: #9AA4B2;
+  --color-inactive-ink: #5B6678;
+  --color-oled: #05070C;
+  --color-oled-text: #9ED8FF;
+  --color-oled-bright: #FFFFFF;
+  --color-oled-dim: #4E7A9A;
+  --color-segment: #5AA2FF;
+  --color-segment-ground: #0A1020;
+  --color-family-mcu: #E6F0FE;
+  --color-family-module: #EDF1F7;
+  --color-family-sensor: #E7F1FA;
+  --color-family-sbc: #EEEFFA;
+  --color-family-tool: #F0F2F6;
+  --shadow-float: 0 8px 24px rgba(11,18,34,0.08);
+}
+[data-theme="monitor"] {
+  --color-ground: #0A1020;
+  --color-surface: #121A2E;
+  --color-raised: #18223A;
+  --color-ink: #E7ECF7;
+  --color-ink-2: #C3CCDD;
+  --color-muted: #93A0BA;
+  --color-hairline: #1E2A44;
+  --color-hairline-strong: #2B3A5A;
+  --color-control-border: #56678A;
+  --color-primary: #5AA2FF;
+  --color-primary-hover: #8DBFFF;
+  --color-on-primary: #0A1020;
+  --color-link: #8DBFFF;
+  --color-signal: #5AA2FF;
+  --color-signal-hover: #8DBFFF;
+  --color-signal-tint: #16294A;
+  --color-on-signal: #0A1020;
+  --color-focus: var(--color-signal);
+  --color-ok: #E7ECF7;
+  --color-ok-tint: #16294A;
+  --color-out: #8DBFFF;
+  --color-out-fill: #16294A;
+  --color-out-tint: #132240;
+  --color-bad: #FF8A7A;
+  --color-bad-tint: #3A1414;
+  --color-info: #8DBFFF;
+  --color-info-tint: #16294A;
+  --color-inactive: #4A5566;
+  --color-inactive-ink: #93A0BA;
+  --color-family-mcu: #16294A;
+  --color-family-module: #18223A;
+  --color-family-sensor: #132538;
+  --color-family-sbc: #1A2140;
+  --color-family-tool: #1A2132;
+  --shadow-float: 0 8px 24px rgba(0,0,0,0.5);
+}
+[data-theme="bench"] {
+  --color-ground: #E9E4D8;
+  --color-surface: #F3EFE6;
+  --color-raised: #ECE7DC;
+  --color-ink: #1A1F2B;
+  --color-ink-2: #343A48;
+  --color-muted: #4E5566;
+  --color-hairline: #D6D0C2;
+  --color-hairline-strong: #BFB8A8;
+  --color-control-border: #7A7A72;
+  --color-signal: #1D5FD0;
+  --color-signal-hover: #13254D;
+  --color-signal-tint: #DCE8FD;
+  --color-on-signal: #FFFFFF;
+  --color-focus: var(--color-signal);
+  --color-ok-tint: #DCE8FD;
+  --color-out-tint: #E6EEFB;
+  --color-bad-tint: #F6DCD6;
+  --color-info-tint: #DCE8FD;
+  --color-family-mcu: #E2E6EC;
+  --color-family-module: #E7E3DA;
+  --color-family-sensor: #E3E6E4;
+  --color-family-sbc: #E8E5DF;
+  --color-family-tool: #E5E2DC;
+  --shadow-float: 0 8px 24px rgba(26,31,43,0.12);
+}
+:root {
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-dot: 999px;
+  --size-target: 44px;
+  --size-row: 48px;
+  --size-row-dense: 44px;
+  --size-chip: 36px;
+  --size-rail: 240px;
+  --size-topbar: 64px;
+  --size-unit-bar: 8px;
+  --size-measure: 70ch;
+  --line-hairline: 1px;
+  --line-focus: 2px;
+  --line-focus-offset: 2px;
+  --line-icon: 1.75;
+  --font-ui: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-serif: "IBM Plex Serif", Georgia, serif;
+}
+.display { font-family: var(--font-ui); font-size: 32px; line-height: 1.15; font-weight: 600; letter-spacing: -0.015em; }
+.title { font-family: var(--font-ui); font-size: 24px; line-height: 1.15; font-weight: 600; letter-spacing: -0.015em; }
+.heading { font-family: var(--font-ui); font-size: 20px; line-height: 1.15; font-weight: 600; }
+.subhead { font-family: var(--font-ui); font-size: 16px; line-height: 1.4; font-weight: 600; }
+.body { font-family: var(--font-ui); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.body-strong { font-family: var(--font-ui); font-size: 14px; line-height: 1.5; font-weight: 500; }
+.small { font-family: var(--font-ui); font-size: 13px; line-height: 1.5; font-weight: 400; }
+.caption { font-family: var(--font-ui); font-size: 12px; line-height: 1.5; font-weight: 400; }
+.eyebrow { font-family: var(--font-ui); font-size: 13px; line-height: 1.4; font-weight: 500; }
+.mono { font-family: var(--font-mono); font-size: 13px; line-height: 1.5; font-weight: 400; }
+.mono-sm { font-family: var(--font-mono); font-size: 12px; line-height: 1.5; font-weight: 400; }
+.numeral-xl { font-family: var(--font-ui); font-size: 64px; line-height: 1; font-weight: 300; letter-spacing: -0.04em; }
+.numeral-lg { font-family: var(--font-ui); font-size: 48px; line-height: 1; font-weight: 300; letter-spacing: -0.03em; }
+.numeral-md { font-family: var(--font-ui); font-size: 32px; line-height: 1.1; font-weight: 300; letter-spacing: -0.01em; }
+.ledger-title { font-family: var(--font-serif); font-size: 48px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; }
+.ledger-heading { font-family: var(--font-serif); font-size: 24px; line-height: 1.2; font-weight: 400; }

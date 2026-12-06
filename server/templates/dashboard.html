@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartLab</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='smartlab/tokens.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='smartlab/components.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='smartlab/app.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='smartlab/dashboard.css') }}">
+</head>
+<body>
+<div class="app">
+  <div class="rail-slot">
+    <nav class="rail" aria-label="Main">
+      <a class="sl-wordmark" href="#overview" aria-label="SmartLab, Overview" style="padding: 4px 10px;">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ink" x="3" y="9" width="5" height="14" rx="1.5"></rect><path class="arc" d="M13.1 9.9a8 8 0 0 1 0 12.2"></path><path class="arc" d="M17.4 6a13 13 0 0 1 0 20"></path><path class="arc sig" d="M21.6 2.2a18 18 0 0 1 0 27.6"></path></svg>
+        SmartLab
+      </a>
+      <div class="rail-nav">
+        <div class="rail-group"><h2>Lab</h2>
+          <a class="rail-link" href="#overview">Overview</a>
+          <a class="rail-link" href="#live">Live Desk</a>
+          <a class="rail-link" href="#inventory">Inventory</a>
+          <a class="rail-link" href="#students">Students</a>
+          <a class="rail-link" href="#history">History</a>
+          <a class="rail-link" href="#insights">Insights</a>
+        </div>
+        <div class="rail-group"><h2>Devices</h2>
+          <a class="rail-link" href="#reader">Reader &amp; Cards</a>
+          <a class="rail-link" href="#alerts">Alerts <span class="rail-count" id="alert-count"></span></a>
+        </div>
+        <div class="rail-group"><h2>Help</h2>
+          <a class="rail-link" href="#guide">Guide</a>
+          <a class="rail-link" href="#settings">Settings</a>
+        </div>
+      </div>
+      <div class="rail-foot">
+        <div class="rail-reader" id="rail-reader"><span class="sl-led sl-led--off" aria-hidden="true"></span>Reader: checking…</div>
+        <span class="rail-user"><b>Lab Administrator</b><span class="sl-hint">Administrator account</span></span>
+      </div>
+    </nav>
+  </div>
+
+  <main class="main">
+    <header class="topbar">
+      <span class="crumb" id="crumb">Lab / <b>Overview</b></span>
+      <div class="sl-search"><svg class="sl-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><label class="sl-sr" for="q">Search</label><input class="sl-input" id="q" type="search" placeholder="Search students, items, tags"><span class="sl-kbd">Ctrl K</span></div>
+      <span class="tb-reader" id="tb-reader"><span class="sl-led sl-led--off" aria-hidden="true"></span>…</span>
+      <span class="tb-clock" id="clock">—</span>
+    </header>
+
+    <div class="page" id="page">
+      <div class="banner banner--bad" id="err-banner" role="alert" hidden><span class="sl-status sl-status--bad"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 .6 9.7 9.2H.3z" fill="currentColor"></path></svg>Can't reach the SmartLab server</span><span class="grow">Check that server.py is running, then try again.</span><button class="sl-btn sl-btn--secondary btn-sm" type="button" data-act="retry">Try again</button></div>
+      <div class="banner banner--off" id="off-banner" role="status" hidden><span class="sl-status sl-status--inactive"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M2.2 7.8 7.8 2.2" stroke="currentColor" stroke-width="1.5"></path></svg>Reader offline</span><span class="grow" id="off-text">The reader keeps visits on board and sends them when it is back.</span></div>
+
+      <section data-page="overview" aria-label="Overview"></section>
+      <section data-page="live" aria-label="Live Desk" hidden></section>
+      <section data-page="inventory" aria-label="Inventory" hidden></section>
+      <section data-page="students" aria-label="Students" hidden></section>
+      <section data-page="history" aria-label="History" hidden></section>
+      <section data-page="insights" aria-label="Insights" hidden></section>
+      <section data-page="reader" aria-label="Reader and cards" hidden></section>
+      <section data-page="alerts" aria-label="Alerts" hidden></section>
+      <section data-page="guide" aria-label="Guide" hidden></section>
+      <section data-page="settings" aria-label="Settings" hidden></section>
+    </div>
+  </main>
+</div>
+
+<nav class="mbar" aria-label="Main (phone)">
+  <a href="#overview">Overview</a><a href="#live">Live</a><a href="#inventory">Items</a><a href="#students">Students</a><a href="#alerts">More</a>
+</nav>
+
+<div class="toast-slot" id="toast-slot" aria-live="polite"></div>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlg-form">
+    <h2 id="dlg-title">Edit</h2>
+    <div id="dlg-body" style="display: grid; gap: 14px;"></div>
+    <p class="err" id="dlg-err" role="alert"></p>
+    <div class="dlg-acts"><button class="sl-btn sl-btn--secondary" value="cancel" type="submit" formnovalidate>Cancel</button><button class="sl-btn sl-btn--primary" id="dlg-ok" value="ok" type="submit">Save</button></div>
+  </form>
+</dialog>
+
+<script src="{{ url_for('static', filename='smartlab/dashboard.js') }}"></script>
+</body>
+</html>

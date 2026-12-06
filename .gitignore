@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+*.bak*
+.vscode/
+.idea/
+build/
+*.log
+Thumbs.db
+.DS_Store
